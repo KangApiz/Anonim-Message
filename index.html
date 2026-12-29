@@ -1026,10 +1026,15 @@
         <input id="avatarInput" type="file" accept="image/*" class="hidden" />
       </div>
 
-      <!-- Strictly hidden for public visitors; only shown after Admin login -->
-      <div id="adminTopbarActions" class="admin-topbar-actions hidden">
-        <button id="backToPublicBtn" type="button" class="btn btn-sm">Lihat Halaman Publik</button>
-        <button id="logoutAdminBtn" type="button" class="btn btn-sm btn-ghost">Logout</button>
+      <!-- Header Right Actions: Home link (always visible) + Admin controls (hidden until login) -->
+      <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+        <a href="https://kangapis.web.id" class="btn btn-sm" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+          &larr; Home
+        </a>
+        <div id="adminTopbarActions" class="admin-topbar-actions hidden">
+          <button id="backToPublicBtn" type="button" class="btn btn-sm">Lihat Halaman Publik</button>
+          <button id="logoutAdminBtn" type="button" class="btn btn-sm btn-ghost">Logout</button>
+        </div>
       </div>
     </header>
 
